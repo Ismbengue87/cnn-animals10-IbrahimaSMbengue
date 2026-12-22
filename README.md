@@ -81,4 +81,4 @@ Une seule graine ; durée d’entraînement limitée ; étiquettes parfois bruit
 
 ## Vidéo
 
-Lien : À COMPLÉTER
+Lien : https://drive.google.com/file/d/1HVhJHbppU94WfMKOzyIhf1mzcF_fxQdk/view?usp=sharing
