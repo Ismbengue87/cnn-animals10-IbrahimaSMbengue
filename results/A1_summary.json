@@ -1,0 +1,23 @@
+{
+  "name": "A1",
+  "family": "cnn",
+  "optimizer": "sgd",
+  "lr": 0.01,
+  "weight_decay": 0.0005,
+  "momentum": 0.9,
+  "trainable": "all",
+  "weights": "aléatoire",
+  "batch_size": 32,
+  "max_epochs": 12,
+  "patience": 4,
+  "scheduler": "ReduceLROnPlateau(max, factor=0.5, patience=2)",
+  "seed": 42,
+  "quick_mode": false,
+  "trainable_params": 1175786,
+  "best_epoch": 11,
+  "epochs_run": 12,
+  "best_val_f1_macro": 0.6446979720356386,
+  "train_time_s": 1833.4354474544525,
+  "hardware": "Tesla T4",
+  "checkpoint": "checkpoints/A1_best.pt"
+}

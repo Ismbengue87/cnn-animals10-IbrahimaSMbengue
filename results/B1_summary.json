@@ -1,0 +1,23 @@
+{
+  "name": "B1",
+  "family": "transfer",
+  "optimizer": "sgd",
+  "lr": 0.01,
+  "weight_decay": 0.0001,
+  "momentum": 0.9,
+  "trainable": "layer4",
+  "weights": "ResNet18_Weights.IMAGENET1K_V1",
+  "batch_size": 32,
+  "max_epochs": 12,
+  "patience": 4,
+  "scheduler": "ReduceLROnPlateau(max, factor=0.5, patience=2)",
+  "seed": 42,
+  "quick_mode": false,
+  "trainable_params": 8398858,
+  "best_epoch": 7,
+  "epochs_run": 11,
+  "best_val_f1_macro": 0.9680793535871555,
+  "train_time_s": 1347.5387043952942,
+  "hardware": "Tesla T4",
+  "checkpoint": "checkpoints/B1_best.pt"
+}
